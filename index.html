@@ -1,0 +1,78 @@
+<!doctype html>
+<html class="no-js" lang="">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title></title>
+  <link rel="stylesheet" href="css/style.css">
+  <meta name="description" content="">
+
+  <meta property="og:title" content="">
+  <meta property="og:type" content="">
+  <meta property="og:url" content="">
+  <meta property="og:image" content="">
+  <meta property="og:image:alt" content="">
+
+  <link rel="icon" href="/favicon.ico" sizes="any">
+  <link rel="icon" href="/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icon.png">
+
+  <link rel="manifest" href="site.webmanifest">
+  <meta name="theme-color" content="#fafafa">
+
+</head>
+
+<body id="body">
+
+  <!-- Add your site or application content here -->
+  <header>  <p>My first homework</p></header>
+  <section>
+    <script src="js/app.js"></script>
+    <img src="https://th.bing.com/th/id/OIP.oi5Xcs-WW-rBXirvFvAScwHaJH?w=137&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3"  alt="m" id="hero">
+    <img src="https://th.bing.com/th/id/OIP.QAJoAvfyhl0FNl0eJf09iAHaHa?w=162&h=180&c=7&r=0&o=7&dpr=1.3&pid=1.7&rm=3" alt="mushroom" id="mushroom">
+  </section>
+
+<script>
+  let hero = document.getElementById('hero');
+  hero.style.position = 'absolute';
+  let x = 10; // початкова позиція квадратика зліва
+  let y = 300; // початкова позиція квадратика зверху
+  hero.style.left = x+"px";
+  hero.style.bottom = y+"px";
+  let mushroom = document.getElementById('mushroom');
+  mushroom.style.position = 'absolute';
+  let x1 = 500; // початкова позиція квадратика зліва
+  let y1 = 300; // початкова позиція квадратика зверху
+  mushroom.style.left = x1+"px";
+  mushroom.style.bottom = y1+"px";
+  let body = document.getElementById("body");
+  body.addEventListener("keydown", move);
+  function move(event) {
+    // alert(event.keyCode);
+    if (event.keyCode === 37) {
+      // alert("left");
+      x -= 10;
+      hero.style.left = x + "px";
+    } else if (event.keyCode === 39) {
+      // alert("right");
+      x += 10;
+      hero.style.left = x + "px";
+    }
+    gameOver();
+  }
+
+  function gameOver() {
+      if (hero.style.left===mushroom.style.left) {
+        alert("Game Over!");
+      }
+    }
+
+
+
+</script>
+  <footer>
+  </footer>
+</body>
+
+</html>
